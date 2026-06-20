@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=70", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "screenshotfreeapi"
+version = "1.0.0"
+description = "Official Python SDK for ScreenshotFreeAPI — screenshot-as-a-service"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "ScreenshotFreeAPI", email = "support@screenshotfreeapi.com" }]
+keywords = ["screenshot", "api", "headless", "web-capture", "pdf"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Developers",
+    "Topic :: Internet :: WWW/HTTP",
+    "Topic :: Multimedia :: Graphics :: Capture :: Screen Capture",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://api.screenshotfreeapi.com"
+Repository = "https://github.com/chinkauchenna2021/screenshotfreeapi-python"
+Issues = "https://github.com/chinkauchenna2021/screenshotfreeapi-python/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["screenshotfreeapi*"]
